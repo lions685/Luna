@@ -16,7 +16,6 @@ from kivy.utils import get_color_from_hex
 # CONFIGURACIÓN DE LUNA
 # -------------------------
 
-API_KEY = ""
 MODEL = "gpt-6-luna"
 API_URL = "https://api.openai.com/v1/responses"
 
