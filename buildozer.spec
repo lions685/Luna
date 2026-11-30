@@ -5,6 +5,8 @@
 
 [app]
 
+android.permissions = INTERNET
+
 # (str) Title of your application
 title = Luna
 
